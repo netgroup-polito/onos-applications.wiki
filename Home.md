@@ -7,9 +7,9 @@ How to compile:
 
 How to install:
 
-- Assuming there is an instance of onos up and running at address <onos-ip>
+- Assuming there is an instance of onos up and running at address y.y.y.y
 - Use the following command in a terminal from the app folder (ovsdbrest):
-	**onos-app <onos-ip> reinstall target/onos-app-ovsdbrest-1.7.0-SNAPSHOT.oar**
+	**onos-app y.y.y.y reinstall target/onos-app-ovsdbrest-1.7.0-SNAPSHOT.oar**
 this will upload the app bundle into onos. Such command is available when setting up the environment for building the onos source code (such as ONOS_ROOT env variable)
 
 How to activate:
