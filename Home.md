@@ -26,7 +26,7 @@ Launch app config file:
 
 - from a unix terminal go to the folder where the ovsdbrest.json file is located, open the file and set your ovsdb nodes, then type type
 
-	**curl --user onos:rocks -X POST -H "Content-Type: application/json" http://<onos-ip>:8181/onos/v1/network/configuration/ -d @ovsdbrest.json**
+	**curl --user onos:rocks -X POST -H "Content-Type: application/json" http://y.y.y.y:8181/onos/v1/network/configuration/ -d @ovsdbrest.json**
 
 Assuming your onos username and password are the default (onos and rocks)
 
@@ -34,7 +34,7 @@ In the onos cli checks if everything is okay with log:display. The config file c
 
 If everything is ok, try the following api with your favorite rest client
 
-**POST http://<onos-ip>:8181/onos/network/ovsdb/bridge**
+**POST http://y.y.y.y:8181/onos/network/ovsdb/bridge**
 
 with request body:
 {
