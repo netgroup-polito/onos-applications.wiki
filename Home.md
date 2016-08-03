@@ -34,7 +34,7 @@ In the onos cli checks if everything is okay with log:display. The config file c
 
 If everything is ok, try the following api with your favorite rest client
 
-**POST http://y.y.y.y:8181/onos/network/ovsdb/bridge**
+**POST http://y.y.y.y:8181/ovsdb/config/bridge**
 
 with request body:
 {
